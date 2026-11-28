@@ -1,0 +1,132 @@
+[
+  {
+    "Entry_ID": "AUD-559675",
+    "Type": "User Authentication",
+    "User_ID": "USR-CUST-01",
+    "Recipient": "Customer Portal",
+    "Timestamp": "2026-11-27T19:25:59.675Z",
+    "Action": "LOGIN_SUCCESS",
+    "Details": "User Rahul Sharma logged in as CUSTOMER",
+    "IP": "::1"
+  },
+  {
+    "Entry_ID": "AUD-555990",
+    "Type": "User Authentication",
+    "User_ID": "USR-AGENT-01",
+    "Recipient": "Customer Portal",
+    "Timestamp": "2026-11-27T19:25:55.990Z",
+    "Action": "LOGIN_SUCCESS",
+    "Details": "User Priya Sharma logged in as AGENT",
+    "IP": "::1"
+  },
+  {
+    "Entry_ID": "AUD-544806",
+    "Type": "User Authentication",
+    "User_ID": "USR-ADITYA-01",
+    "Recipient": "Customer Portal",
+    "Timestamp": "2026-11-27T19:25:44.806Z",
+    "Action": "LOGIN_SUCCESS",
+    "Details": "User Aditya Bothra logged in as CUSTOMER",
+    "IP": "::1"
+  },
+  {
+    "Entry_ID": "AUD-859607",
+    "Type": "Billing & Payment",
+    "User_ID": "USR-CUST-01",
+    "Recipient": "Payment Master D5",
+    "Timestamp": "2026-10-31T15:00:59.607Z",
+    "Action": "PAYMENT_CAPTURE",
+    "Details": "Payment PAY-TXN-859583 settled for ₹78750",
+    "IP": "127.0.0.1"
+  },
+  {
+    "Entry_ID": "AUD-859605",
+    "Type": "Booking Creation",
+    "User_ID": "USR-CUST-01",
+    "Recipient": "Booking Master D3",
+    "Timestamp": "2026-10-31T15:00:59.605Z",
+    "Action": "CREATE_BOOKING",
+    "Details": "Booking BKG-2026-6554 confirmed for package Ladakh High Pass Odyssey: Leh, Nubra Valley & Pangong Tso. 2 passengers.",
+    "IP": "127.0.0.1"
+  },
+  {
+    "Entry_ID": "AUD-973336",
+    "Type": "Customer Registration",
+    "User_ID": "USR-CUST-73323",
+    "Recipient": "User Master D1",
+    "Timestamp": "2026-10-25T13:12:53.336Z",
+    "Action": "REGISTER_SUCCESS",
+    "Details": "New user registered: bgv (df@gmail.com)",
+    "IP": "127.0.0.1"
+  },
+  {
+    "Entry_ID": "AUD-802613",
+    "Type": "User Authentication",
+    "User_ID": "USR-DRIVER-01",
+    "Recipient": "Customer Portal",
+    "Timestamp": "2026-10-25T13:10:02.613Z",
+    "Action": "LOGIN_SUCCESS",
+    "Details": "User Vikram Singh logged in as DRIVER",
+    "IP": "127.0.0.1"
+  },
+  {
+    "Entry_ID": "AUD-686885",
+    "Type": "User Authentication",
+    "User_ID": "USR-AGENT-01",
+    "Recipient": "Customer Portal",
+    "Timestamp": "2026-10-25T13:08:06.885Z",
+    "Action": "LOGIN_SUCCESS",
+    "Details": "User Priya Sharma logged in as AGENT",
+    "IP": "127.0.0.1"
+  },
+  {
+    "Entry_ID": "AUD-684445",
+    "Type": "Profile Update",
+    "User_ID": "USR-CUST-01",
+    "Recipient": "Customer Database D1",
+    "Timestamp": "2026-10-25T13:08:04.445Z",
+    "Action": "PROFILE_UPDATE",
+    "Details": "Profile details updated for Aditya Bothra",
+    "IP": "127.0.0.1"
+  },
+  {
+    "Entry_ID": "AUD-001",
+    "Type": "System Boot & Init",
+    "User_ID": "USR-ADMIN-01",
+    "Recipient": "System Core",
+    "Timestamp": "2026-10-25T12:00:00.000Z",
+    "Action": "DATABASE_INITIALIZATION",
+    "Details": "TTMS initialized with D1-D6 Data Dictionary tables per specification.",
+    "IP": "127.0.0.1"
+  },
+  {
+    "Entry_ID": "AUD-002",
+    "Type": "User Authentication",
+    "User_ID": "USR-CUST-01",
+    "Recipient": "Customer Portal",
+    "Timestamp": "2026-10-25T14:20:10.000Z",
+    "Action": "LOGIN_SUCCESS",
+    "Details": "User Aditya Bothra authenticated successfully with role [customer].",
+    "IP": "192.168.1.45"
+  },
+  {
+    "Entry_ID": "AUD-003",
+    "Type": "Booking & Reservation",
+    "User_ID": "USR-CUST-01",
+    "Recipient": "Booking Engine D3",
+    "Timestamp": "2026-10-25T14:32:00.000Z",
+    "Action": "CREATE_BOOKING",
+    "Details": "Booking BKG-2026-9001 confirmed for PKG-KASHMIR-01. 2 seats allocated.",
+    "IP": "192.168.1.45"
+  },
+  {
+    "Entry_ID": "AUD-004",
+    "Type": "Billing & Payment",
+    "User_ID": "USR-CUST-01",
+    "Recipient": "Payment Gateway D5",
+    "Timestamp": "2026-10-25T14:31:45.000Z",
+    "Action": "PAYMENT_CAPTURE",
+    "Details": "Payment PAY-TXN-1001 for ₹50,397.90 verified and settled.",
+    "IP": "192.168.1.45"
+  }
+]

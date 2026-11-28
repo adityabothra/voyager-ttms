@@ -1,0 +1,26 @@
+[
+  {
+    "Code": "WELCOME10",
+    "Discount_Type": "percentage",
+    "Value": 10,
+    "Max_Discount": 3000,
+    "Min_Amount": 10000,
+    "Description": "10% instant discount up to ₹3,000 on your first booking"
+  },
+  {
+    "Code": "ADITYA2026",
+    "Discount_Type": "flat",
+    "Value": 2000,
+    "Max_Discount": 2000,
+    "Min_Amount": 15000,
+    "Description": "Special ₹2,000 festive waiver for Techno Main Salt Lake TTMS project!"
+  },
+  {
+    "Code": "SUMMER500",
+    "Discount_Type": "flat",
+    "Value": 500,
+    "Max_Discount": 500,
+    "Min_Amount": 5000,
+    "Description": "Flat ₹500 off on all tours"
+  }
+]

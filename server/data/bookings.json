@@ -1,0 +1,160 @@
+[
+  {
+    "Booking_ID": "BKG-2026-6554",
+    "Customer_ID": "USR-CUST-01",
+    "Customer_Name": "Rahul Sharma",
+    "Customer_Email": "customer@ttms.com",
+    "Customer_Phone": "+91 98200 12345",
+    "Package_ID": "PKG-LADAKH-05",
+    "Package_Title": "Ladakh High Pass Odyssey: Leh, Nubra Valley & Pangong Tso",
+    "Travel_Dates": {
+      "Start_Date": "2026-11-05",
+      "End_Date": "2026-11-10",
+      "Duration": "8 Days / 7 Nights"
+    },
+    "Travelers": [
+      {
+        "Name": "Rahul Sharma",
+        "Age": 26,
+        "Gender": "Male",
+        "ID_Proof": "P9820194",
+        "Seat_No": "1A"
+      },
+      {
+        "Name": "Pooja Sharma",
+        "Age": 25,
+        "Gender": "Female",
+        "ID_Proof": "P9820195",
+        "Seat_No": "1B"
+      }
+    ],
+    "Hotel_Reservation": {
+      "Reservation_ID": "RES-HTL-6554",
+      "Hotel_ID": "HTL-LADAKH-04",
+      "Hotel_Name": "The Grand Dragon Himalayan Resort",
+      "Room_Type": "Himalayan View Deluxe",
+      "Check_In": "2026-11-05",
+      "Check_Out": "2026-11-10",
+      "Voucher_Code": "VCH-6554",
+      "Status": "Confirmed"
+    },
+    "Transport_Reservation": {
+      "Reservation_ID": "RES-TR-6554",
+      "Transport_ID": "TR-101",
+      "Vehicle_Name": "Luxury AC SUV (Toyota Innova Crysta)",
+      "Vehicle_Number": "WB-06-AZ-9988",
+      "Driver_ID": "STF-DR-201",
+      "Driver_Name": "Vikram Singh",
+      "Driver_Phone": "+91 98450 67890",
+      "Status": "Assigned"
+    },
+    "Guide_Assignment": {
+      "Staff_ID": "STF-GD-101",
+      "Guide_Name": "Rahul Verma",
+      "Guide_Phone": "+91 98111 22334",
+      "Languages": "English, Hindi, Bengali, French",
+      "Status": "Assigned"
+    },
+    "Pricing": {
+      "Base_Fare_Per_Person": 38500,
+      "Travelers_Count": 2,
+      "Subtotal": 77000,
+      "Discount_Code": "ADITYA2026",
+      "Discount_Amount": 2000,
+      "Taxable_Amount": 75000,
+      "GST_Tax_5_Percent": 3750,
+      "Total_Amount": 78750,
+      "Currency": "INR"
+    },
+    "Payment_ID": "PAY-TXN-859583",
+    "Payment_Status": "Completed",
+    "Status": "Confirmed",
+    "Created_At": "2026-10-31T15:00:59.597Z",
+    "E_Ticket": {
+      "Ticket_ID": "TCK-2026-6554",
+      "Issued_At": "2026-10-31T15:00:59.597Z",
+      "QR_Code_Data": "TTMS-TICKET-TCK-2026-6554-USR-CUST-01-PKG-LADAKH-05",
+      "Gate_Reporting": "Reporting 2 Hours Prior at Airport/Station Hub",
+      "Emergency_Contact": "+91 98300 11223 (24/7 TTMS Care)"
+    }
+  },
+  {
+    "Booking_ID": "BKG-2026-9001",
+    "Customer_ID": "USR-CUST-01",
+    "Customer_Name": "Aditya Bothra",
+    "Customer_Email": "customer@ttms.com",
+    "Customer_Phone": "+91 98305 24034",
+    "Package_ID": "PKG-KASHMIR-01",
+    "Package_Title": "Kashmir: Paradise on Earth - Srinagar, Gulmarg & Pahalgam",
+    "Travel_Dates": {
+      "Start_Date": "2026-11-10",
+      "End_Date": "2026-11-15",
+      "Duration": "6 Days / 5 Nights"
+    },
+    "Travelers": [
+      {
+        "Name": "Aditya Bothra",
+        "Age": 21,
+        "Gender": "Male",
+        "ID_Proof": "AADHAAR-8921-4451-9012",
+        "Seat_No": "1A"
+      },
+      {
+        "Name": "Rohan Sen",
+        "Age": 22,
+        "Gender": "Male",
+        "ID_Proof": "AADHAAR-4412-8812-3312",
+        "Seat_No": "1B"
+      }
+    ],
+    "Hotel_Reservation": {
+      "Reservation_ID": "RES-HTL-8801",
+      "Hotel_ID": "HTL-SRINAGAR-01",
+      "Hotel_Name": "The Grand Palace Resort & Houseboats",
+      "Room_Type": "Royal Dal-View Suite",
+      "Check_In": "2026-11-10",
+      "Check_Out": "2026-11-15",
+      "Voucher_Code": "VCH-HTL-9001",
+      "Status": "Confirmed"
+    },
+    "Transport_Reservation": {
+      "Reservation_ID": "RES-TR-7701",
+      "Transport_ID": "TR-101",
+      "Vehicle_Name": "Luxury AC SUV (Toyota Innova Crysta)",
+      "Vehicle_Number": "WB-06-AZ-9988",
+      "Driver_ID": "STF-DR-201",
+      "Driver_Name": "Vikram Singh",
+      "Driver_Phone": "+91 98450 67890",
+      "Status": "Assigned"
+    },
+    "Guide_Assignment": {
+      "Staff_ID": "STF-GD-101",
+      "Guide_Name": "Rahul Verma",
+      "Guide_Phone": "+91 98111 22334",
+      "Languages": "English, Hindi, Bengali",
+      "Status": "Assigned"
+    },
+    "Pricing": {
+      "Base_Fare_Per_Person": 24999,
+      "Travelers_Count": 2,
+      "Subtotal": 49998,
+      "Discount_Code": "ADITYA2026",
+      "Discount_Amount": 2000,
+      "Taxable_Amount": 47998,
+      "GST_Tax_5_Percent": 2399.9,
+      "Total_Amount": 50397.9,
+      "Currency": "INR"
+    },
+    "Payment_ID": "PAY-TXN-1001",
+    "Payment_Status": "Completed",
+    "Status": "Confirmed",
+    "Created_At": "2026-10-25T14:30:00.000Z",
+    "E_Ticket": {
+      "Ticket_ID": "TCK-2026-9001",
+      "Issued_At": "2026-10-25T14:32:00.000Z",
+      "QR_Code_Data": "TTMS-TICKET-BKG-2026-9001-CUSTOMER-ADITYA-BOTHRA-KASHMIR",
+      "Gate_Reporting": "Srinagar Terminal 1 - 09:00 AM",
+      "Emergency_Contact": "+91 98300 11223 (24/7 TTMS Care)"
+    }
+  }
+]

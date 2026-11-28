@@ -1,0 +1,183 @@
+[
+  {
+    "User_ID": "USR-ADMIN-01",
+    "Username": "admin@ttms.com",
+    "Password": "password123",
+    "Role": "admin",
+    "Profile_Details": {
+      "Name": "Chief Operations Admin",
+      "Email": "admin@ttms.com",
+      "Phone": "+91 98300 11223",
+      "Designation": "System Administrator",
+      "Status": "Active",
+      "Avatar": "https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=250&q=80"
+    }
+  },
+  {
+    "User_ID": "USR-AGENT-01",
+    "Username": "agent@ttms.com",
+    "Password": "password123",
+    "Role": "agent",
+    "Profile_Details": {
+      "Name": "Priya Sharma",
+      "Email": "agent@ttms.com",
+      "Phone": "+91 98210 54321",
+      "Designation": "Senior Travel Specialist & Itinerary Planner",
+      "Agency": "Voyager Travel Corporate",
+      "Status": "Active",
+      "Avatar": "https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?auto=format&fit=crop&w=250&q=80"
+    }
+  },
+  {
+    "User_ID": "USR-CUST-01",
+    "Username": "customer@ttms.com",
+    "Password": "password123",
+    "Role": "customer",
+    "Profile_Details": {
+      "Name": "Rahul Sharma",
+      "Email": "customer@ttms.com",
+      "Phone": "+91 98200 12345",
+      "Address": "42 Park Avenue, Metro City",
+      "Passport_ID": "P9820194",
+      "National_ID": "GOVT-ID-8812-4412",
+      "Travel_Preferences": {
+        "Meal_Type": "Vegetarian",
+        "Seat_Preference": "Window",
+        "Travel_Pace": "Moderate"
+      },
+      "Saved_Travelers": [
+        {
+          "Name": "Rahul Sharma",
+          "Age": 26,
+          "Gender": "Male",
+          "Relationship": "Self",
+          "ID_Proof": "P9820194"
+        },
+        {
+          "Name": "Pooja Sharma",
+          "Age": 25,
+          "Gender": "Female",
+          "Relationship": "Spouse",
+          "ID_Proof": "P9820195"
+        }
+      ],
+      "Status": "Active"
+    }
+  },
+  {
+    "User_ID": "USR-ADITYA-01",
+    "Username": "aditya@ttms.com",
+    "Password": "password123",
+    "Role": "customer",
+    "Profile_Details": {
+      "Name": "Aditya Bothra",
+      "Email": "aditya@ttms.com",
+      "Phone": "+91 98305 24034",
+      "Institute": "Techno Main Salt Lake",
+      "Roll_No": "13030524034",
+      "Address": "Salt Lake Campus, Kolkata, West Bengal 700091",
+      "Passport_ID": "Z8492019",
+      "National_ID": "AADHAAR-8921-4451-9012",
+      "Travel_Preferences": {
+        "Meal_Type": "Vegetarian",
+        "Seat_Preference": "Window",
+        "Travel_Pace": "Moderate"
+      },
+      "Saved_Travelers": [
+        {
+          "Name": "Aditya Bothra",
+          "Age": 21,
+          "Gender": "Male",
+          "Relationship": "Self",
+          "ID_Proof": "AADHAAR-8921-4451-9012"
+        }
+      ],
+      "Status": "Active"
+    }
+  },
+  {
+    "User_ID": "USR-GUIDE-01",
+    "Username": "guide@ttms.com",
+    "Password": "password123",
+    "Role": "guide",
+    "Profile_Details": {
+      "Name": "Rahul Verma",
+      "Email": "guide@ttms.com",
+      "Phone": "+91 98111 22334",
+      "Staff_ID": "STF-GD-101",
+      "Languages": [
+        "English",
+        "Hindi",
+        "Bengali",
+        "French"
+      ],
+      "Specialization": "Himalayan Heritage, Photography & High Altitude Treks",
+      "Rating": 4.95,
+      "Availability": "Available",
+      "Status": "Active",
+      "Avatar": "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&w=250&q=80"
+    }
+  },
+  {
+    "User_ID": "USR-DRIVER-01",
+    "Username": "driver@ttms.com",
+    "Password": "password123",
+    "Role": "driver",
+    "Profile_Details": {
+      "Name": "Vikram Singh",
+      "Email": "driver@ttms.com",
+      "Phone": "+91 98450 67890",
+      "Staff_ID": "STF-DR-201",
+      "License_No": "DL-IND-WB-2021-99881",
+      "Vehicle_Assigned": "Toyota Innova Crysta AC (WB-06-AZ-9988)",
+      "Rating": 4.9,
+      "Availability": "Available",
+      "Status": "Active",
+      "Avatar": "https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&w=250&q=80"
+    }
+  },
+  {
+    "User_ID": "USR-PARTNER-01",
+    "Username": "partner@ttms.com",
+    "Password": "password123",
+    "Role": "partner",
+    "Profile_Details": {
+      "Name": "Rajesh Mukherjee (Partner Manager)",
+      "Email": "partner@ttms.com",
+      "Phone": "+91 98311 55667",
+      "Organization": "Heritage Stays & Luxury Transit Partners Ltd.",
+      "City": "Kolkata / Pan-India",
+      "Status": "Active",
+      "Avatar": "https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?auto=format&fit=crop&w=250&q=80"
+    }
+  },
+  {
+    "User_ID": "USR-CUST-73323",
+    "Username": "df@gmail.com",
+    "Password": "abc@12342",
+    "Role": "customer",
+    "Profile_Details": {
+      "Name": "bgv",
+      "Email": "df@gmail.com",
+      "Phone": "+91929388381",
+      "Address": "KOL",
+      "Passport_ID": "AADHAR",
+      "Travel_Preferences": {
+        "Meal_Type": "Vegetarian",
+        "Seat_Preference": "Window",
+        "Travel_Pace": "Moderate",
+        "Preferred_Language": "English"
+      },
+      "Saved_Travelers": [
+        {
+          "Name": "bgv",
+          "Age": 25,
+          "Gender": "Unspecified",
+          "Relationship": "Self",
+          "ID_Proof": "AADHAR"
+        }
+      ],
+      "Status": "Active"
+    }
+  }
+]

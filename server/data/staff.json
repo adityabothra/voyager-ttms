@@ -1,0 +1,81 @@
+[
+  {
+    "Staff_ID": "STF-GD-101",
+    "User_ID": "USR-GUIDE-01",
+    "Name": "Rahul Verma",
+    "Role": "guide",
+    "Languages": [
+      "English",
+      "Hindi",
+      "Bengali",
+      "French"
+    ],
+    "Specialization": "Himalayan Heritage, Botanical Trails & Photography",
+    "Rating": 4.95,
+    "Experience_Years": 8,
+    "Phone": "+91 98111 22334",
+    "Availability": "Available",
+    "Assigned_Tours": [
+      "BKG-2026-9001",
+      "BKG-2026-6554"
+    ]
+  },
+  {
+    "Staff_ID": "STF-GD-102",
+    "User_ID": null,
+    "Name": "Ananya Sen",
+    "Role": "guide",
+    "Languages": [
+      "English",
+      "Bengali",
+      "German"
+    ],
+    "Specialization": "Rajasthani Forts, Architecture & Royal Folklore",
+    "Rating": 4.9,
+    "Experience_Years": 6,
+    "Phone": "+91 98222 33445",
+    "Availability": "Available",
+    "Assigned_Tours": []
+  },
+  {
+    "Staff_ID": "STF-DR-201",
+    "User_ID": "USR-DRIVER-01",
+    "Name": "Vikram Singh",
+    "Role": "driver",
+    "License_No": "DL-IND-WB-2021-99881",
+    "Vehicle_ID": "TR-101",
+    "Vehicle_Name": "Toyota Innova Crysta AC (WB-06-AZ-9988)",
+    "Rating": 4.9,
+    "Phone": "+91 98450 67890",
+    "Availability": "Available",
+    "Assigned_Trips": [
+      {
+        "Trip_ID": "TRIP-9001",
+        "Booking_ID": "BKG-2026-9001",
+        "Destination": "Kashmir Valley Circuit",
+        "Status": "Scheduled",
+        "Travel_Date": "2026-11-10"
+      },
+      {
+        "Trip_ID": "TRIP-6554",
+        "Booking_ID": "BKG-2026-6554",
+        "Destination": "Ladakh (Leh, Khardung La, Nubra, Pangong)",
+        "Status": "Scheduled",
+        "Travel_Date": "2026-11-05"
+      }
+    ]
+  },
+  {
+    "Staff_ID": "STF-DR-202",
+    "User_ID": null,
+    "Name": "Mohan Lal",
+    "Role": "driver",
+    "License_No": "DL-IND-RJ-2019-44552",
+    "Vehicle_ID": "TR-102",
+    "Vehicle_Name": "Volvo 9600 AC Executive Coach (DL-01-EA-5544)",
+    "Rating": 4.8,
+    "Phone": "+91 98711 00223",
+    "Availability": "Available",
+    "Assigned_Trips": []
+  }
+]

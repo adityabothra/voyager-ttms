@@ -1,0 +1,34 @@
+[
+  {
+    "Payment_ID": "PAY-TXN-859583",
+    "Booking_ID": "BKG-2026-6554",
+    "Customer_ID": "USR-CUST-01",
+    "Amount": 78750,
+    "Subtotal": 77000,
+    "Discount": 2000,
+    "Tax": 3750,
+    "Coupon_Code": "ADITYA2026",
+    "Method": "Payment Gateway - UPI",
+    "Status": "Success",
+    "Transaction_Ref": "TXN-REF-58859601",
+    "Invoice_Number": "INV-TTMS-2026-6554",
+    "Receipt_Date": "2026-10-31T15:00:59.601Z",
+    "Refund_Details": null
+  },
+  {
+    "Payment_ID": "PAY-TXN-1001",
+    "Booking_ID": "BKG-2026-9001",
+    "Customer_ID": "USR-CUST-01",
+    "Amount": 50397.9,
+    "Subtotal": 49998,
+    "Discount": 2000,
+    "Tax": 2399.9,
+    "Coupon_Code": "ADITYA2026",
+    "Method": "UPI / Online Card Transfer",
+    "Status": "Success",
+    "Transaction_Ref": "UPI-REF-2026-981248-HDFC",
+    "Invoice_Number": "INV-TTMS-2026-001",
+    "Receipt_Date": "2026-10-25T14:31:45.000Z",
+    "Refund_Details": null
+  }
+]

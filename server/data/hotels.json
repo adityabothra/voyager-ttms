@@ -1,0 +1,116 @@
+[
+  {
+    "Hotel_ID": "HTL-SRINAGAR-01",
+    "Name": "The Grand Palace Resort & Houseboats",
+    "Destination": "Srinagar, Kashmir",
+    "Star_Rating": 5,
+    "Room_Types": [
+      {
+        "Type": "Deluxe Heritage Room",
+        "Rate": 4500,
+        "Available_Rooms": 12
+      },
+      {
+        "Type": "Royal Dal-View Suite",
+        "Rate": 7500,
+        "Available_Rooms": 6
+      },
+      {
+        "Type": "Luxury Houseboat Cedar Suite",
+        "Rate": 6000,
+        "Available_Rooms": 4
+      }
+    ],
+    "Address": "Boulevard Road, Dal Lake, Srinagar, J&K",
+    "Contact": "+91 194 2501000",
+    "Amenities": [
+      "Lake View",
+      "Heated Rooms",
+      "Houseboat Dining",
+      "Free High-speed Wi-Fi",
+      "Spa"
+    ],
+    "Image": "https://images.unsplash.com/photo-1566073771259-6a8506099945?auto=format&fit=crop&w=600&q=80"
+  },
+  {
+    "Hotel_ID": "HTL-JAIPUR-02",
+    "Name": "Heritage Haveli & Palatial Suites",
+    "Destination": "Jaipur, Rajasthan",
+    "Star_Rating": 5,
+    "Room_Types": [
+      {
+        "Type": "Maharaja Heritage Room",
+        "Rate": 4800,
+        "Available_Rooms": 15
+      },
+      {
+        "Type": "Royal Courtyard Suite",
+        "Rate": 8200,
+        "Available_Rooms": 8
+      }
+    ],
+    "Address": "Amer Road, Pink City, Jaipur, Rajasthan",
+    "Contact": "+91 141 2672000",
+    "Amenities": [
+      "Swimming Pool",
+      "Rooftop Fort View",
+      "Folk Dance Stage",
+      "Ayurveda Spa"
+    ],
+    "Image": "https://images.unsplash.com/photo-1582719478250-c89cae4dc85b?auto=format&fit=crop&w=600&q=80"
+  },
+  {
+    "Hotel_ID": "HTL-KERALA-03",
+    "Name": "Spice Village & Lake Canopy Resort",
+    "Destination": "Munnar & Alleppey, Kerala",
+    "Star_Rating": 4,
+    "Room_Types": [
+      {
+        "Type": "Garden Cottage",
+        "Rate": 3800,
+        "Available_Rooms": 10
+      },
+      {
+        "Type": "Private AC Houseboat Cabin",
+        "Rate": 6500,
+        "Available_Rooms": 5
+      }
+    ],
+    "Address": "Punnamada, Alleppey Backwaters, Kerala",
+    "Contact": "+91 477 2243000",
+    "Amenities": [
+      "Houseboat Jetty",
+      "Ayurvedic Wellness Spa",
+      "Backwater View Dining",
+      "Eco Certified"
+    ],
+    "Image": "https://images.unsplash.com/photo-1540555700478-4be289fbecef?auto=format&fit=crop&w=600&q=80"
+  },
+  {
+    "Hotel_ID": "HTL-LADAKH-04",
+    "Name": "The Grand Dragon Himalayan Resort",
+    "Destination": "Leh & Nubra, Ladakh",
+    "Star_Rating": 4,
+    "Room_Types": [
+      {
+        "Type": "Himalayan View Deluxe",
+        "Rate": 5200,
+        "Available_Rooms": 8
+      },
+      {
+        "Type": "Nubra Valley Luxury Glamping Tent",
+        "Rate": 6800,
+        "Available_Rooms": 6
+      }
+    ],
+    "Address": "Old Road Sheynam, Leh, Ladakh",
+    "Contact": "+91 1982 255266",
+    "Amenities": [
+      "Oxygen Enrichment on Request",
+      "Underfloor Heating",
+      "Solar Powered",
+      "Mountain Terrace"
+    ],
+    "Image": "https://images.unsplash.com/photo-1520250497591-112f2f40a3f4?auto=format&fit=crop&w=600&q=80"
+  }
+]

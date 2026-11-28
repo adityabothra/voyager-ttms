@@ -1,0 +1,58 @@
+[
+  {
+    "Transport_ID": "TR-101",
+    "Type": "Luxury AC SUV (Toyota Innova Crysta)",
+    "Vehicle_Number": "WB-06-AZ-9988",
+    "Capacity": 6,
+    "Origin": "Srinagar Airport / City Hub",
+    "Destination": "Gulmarg - Pahalgam Circuit",
+    "Rate_Per_Day": 3500,
+    "Assigned_Driver_ID": "STF-DR-201",
+    "Driver_Name": "Vikram Singh",
+    "Driver_Phone": "+91 98450 67890",
+    "Availability": "Available",
+    "Status": "Active"
+  },
+  {
+    "Transport_ID": "TR-102",
+    "Type": "Volvo 9600 Multi-Axle AC Executive Coach",
+    "Vehicle_Number": "DL-01-EA-5544",
+    "Capacity": 35,
+    "Origin": "Delhi NCR Hub",
+    "Destination": "Jaipur - Agra Heritage Circuit",
+    "Rate_Per_Day": 14000,
+    "Assigned_Driver_ID": "STF-DR-202",
+    "Driver_Name": "Mohan Lal",
+    "Driver_Phone": "+91 98711 00223",
+    "Availability": "Available",
+    "Status": "Active"
+  },
+  {
+    "Transport_ID": "TR-103",
+    "Type": "Private AC Cruiser (Tempo Traveller Premium 17-Seater)",
+    "Vehicle_Number": "KL-04-CB-1234",
+    "Capacity": 17,
+    "Origin": "Cochin International Airport",
+    "Destination": "Munnar - Thekkady - Alleppey",
+    "Rate_Per_Day": 6000,
+    "Assigned_Driver_ID": "STF-DR-203",
+    "Driver_Name": "Joseph Mathew",
+    "Driver_Phone": "+91 98470 33445",
+    "Availability": "Available",
+    "Status": "Active"
+  },
+  {
+    "Transport_ID": "TR-104",
+    "Type": "High Altitude 4x4 Expedition Cruiser (Mahindra Scorpio-N)",
+    "Vehicle_Number": "LA-02-B-7711",
+    "Capacity": 5,
+    "Origin": "Leh Kushok Bakula Rimpochee Airport",
+    "Destination": "Khardung La - Nubra - Pangong Lake",
+    "Rate_Per_Day": 5000,
+    "Assigned_Driver_ID": "STF-DR-204",
+    "Driver_Name": "Tenzing Norbu",
+    "Driver_Phone": "+91 98160 55667",
+    "Availability": "Available",
+    "Status": "Active"
+  }
+]

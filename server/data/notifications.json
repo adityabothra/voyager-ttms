@@ -1,0 +1,119 @@
+[
+  {
+    "Notification_ID": "NOTIF-05431FA2",
+    "User_ID": "USR-DRIVER-01",
+    "Role": "driver",
+    "Title": "New Trip Assignment",
+    "Message": "You are scheduled to drive for group #BKG-2026-6554 starting on 2026-11-05.",
+    "Type": "system_alert",
+    "Read": false,
+    "Timestamp": "2026-10-31T15:00:59.622Z",
+    "Delivery_Channels": [
+      "in-app",
+      "sms",
+      "email"
+    ]
+  },
+  {
+    "Notification_ID": "NOTIF-1E316440",
+    "User_ID": "USR-GUIDE-01",
+    "Role": "guide",
+    "Title": "New Tour Lead Assignment",
+    "Message": "You are assigned to tour Ladakh High Pass Odyssey: Leh, Nubra Valley & Pangong Tso (BKG-2026-6554) starting on 2026-11-05.",
+    "Type": "system_alert",
+    "Read": false,
+    "Timestamp": "2026-10-31T15:00:59.620Z",
+    "Delivery_Channels": [
+      "in-app",
+      "sms",
+      "email"
+    ]
+  },
+  {
+    "Notification_ID": "NOTIF-3C510CFC",
+    "User_ID": "USR-CUST-01",
+    "Role": "customer",
+    "Title": "Booking Confirmed!",
+    "Message": "Your booking #BKG-2026-6554 for Ladakh High Pass Odyssey: Leh, Nubra Valley & Pangong Tso has been successfully reserved. E-Ticket issued: TCK-2026-6554.",
+    "Type": "system_alert",
+    "Read": false,
+    "Timestamp": "2026-10-31T15:00:59.619Z",
+    "Delivery_Channels": [
+      "in-app",
+      "sms",
+      "email"
+    ]
+  },
+  {
+    "Notification_ID": "NOTIF-981CEB41",
+    "User_ID": "USR-CUST-73323",
+    "Role": "customer",
+    "Title": "Welcome to TTMS!",
+    "Message": "Thank you for creating an account with TTMS. Start exploring breathtaking packages today!",
+    "Type": "system_alert",
+    "Read": false,
+    "Timestamp": "2026-10-25T13:12:53.342Z",
+    "Delivery_Channels": [
+      "in-app",
+      "sms",
+      "email"
+    ]
+  },
+  {
+    "Notification_ID": "NOTIF-01",
+    "User_ID": "USR-CUST-01",
+    "Role": "customer",
+    "Title": "Booking & E-Ticket Confirmed!",
+    "Message": "Your booking BKG-2026-9001 for \"Kashmir: Paradise on Earth\" is confirmed. Your E-Ticket and Hotel Voucher are ready to print.",
+    "Type": "booking_confirmation",
+    "Read": false,
+    "Timestamp": "2026-10-25T14:32:05.000Z",
+    "Delivery_Channels": [
+      "in-app",
+      "email",
+      "sms"
+    ]
+  },
+  {
+    "Notification_ID": "NOTIF-02",
+    "User_ID": "USR-CUST-01",
+    "Role": "customer",
+    "Title": "Payment Receipt Generated",
+    "Message": "Payment of ₹50,397.90 for Invoice INV-TTMS-2026-001 has been credited via UPI reference UPI-REF-2026-981248-HDFC.",
+    "Type": "payment_success",
+    "Read": true,
+    "Timestamp": "2026-10-25T14:31:50.000Z",
+    "Delivery_Channels": [
+      "in-app",
+      "email"
+    ]
+  },
+  {
+    "Notification_ID": "NOTIF-03",
+    "User_ID": "USR-GUIDE-01",
+    "Role": "guide",
+    "Title": "New Tour Assignment: Kashmir Valley",
+    "Message": "You have been assigned as lead tour guide for Kashmir Paradise departing on 2026-11-10 (Booking BKG-2026-9001).",
+    "Type": "tour_assignment",
+    "Read": false,
+    "Timestamp": "2026-10-25T14:33:00.000Z",
+    "Delivery_Channels": [
+      "in-app",
+      "sms"
+    ]
+  },
+  {
+    "Notification_ID": "NOTIF-04",
+    "User_ID": "USR-DRIVER-01",
+    "Role": "driver",
+    "Title": "Trip Route Scheduled: Srinagar Circuit",
+    "Message": "You are assigned to vehicle WB-06-AZ-9988 for tourist group Aditya Bothra on 2026-11-10.",
+    "Type": "trip_assignment",
+    "Read": false,
+    "Timestamp": "2026-10-25T14:33:10.000Z",
+    "Delivery_Channels": [
+      "in-app",
+      "sms"
+    ]
+  }
+]
